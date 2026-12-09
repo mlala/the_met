@@ -1,3 +1,5 @@
 layout: page
 title: "Sources"
-permalink: /URL-PATH
+permalink: /sources
+
+
