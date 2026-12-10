@@ -37,8 +37,18 @@ In summary, my research left me with these questions and estimations:
 
 
 ## Methodology
+### AI Disclaimer
+No AI was used in the research, brainstorming, writing, coding, data analysis, editing, data visualization, or in any other capacity in the creation, ideation, and presentation of this project. All work and ideas unless cited are my own.
+### Materials
 
-TBD
+- [The Metropolitan Museum of Art Open Access CSV - CC0 1.0](https://github.com/metmuseum/openaccess)
+- [Open Refine](https://openrefine.org/)
+- [Pandas](https://pandas.pydata.org/)
+- [Numpy (in support of Plotly and Pandas libraries)](https://numpy.org/)
+- [Plotly - Open Source Library](https://plotly.com/python/)
+- [JupyterLab ](https://jupyter.org/)
+### Methods
+
 
 ## Results
 
