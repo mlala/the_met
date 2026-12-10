@@ -47,6 +47,7 @@ No AI was used in the research, brainstorming, writing, coding, data analysis, e
 - [Numpy (in support of Plotly and Pandas libraries)](https://numpy.org/)
 - [Plotly - Open Source Library](https://plotly.com/python/)
 - [JupyterLab ](https://jupyter.org/)
+- The Metropolitan Museum of Art press releases and newspaper articles on repatriations[^11][^12][^13][^14]
 ### Methods
 
 
@@ -69,3 +70,7 @@ TBD
 [^8]: Martin Bailey, “We Serve All Cultures, Say the Big, Global Museums: World’s Leading Institutions Release a Declaration on Restitution,” _The Art Newspaper - International Art News and Events_, January 1, 2003, https://www.theartnewspaper.com/2003/01/01/we-serve-all-cultures-say-the-big-global-museums-worlds-leading-institutions-release-a-declaration-on-restitution.
 [^9]: Emery Patrick Effiboley, “Reflections on the Issue of Repatriation of Looted and Illegally Acquired African Cultural Objects in Western Museums,” _Contemporary Journal of African Studies_ (Accra) 7, no. 1 (2020): 67–83, 3130636286, pp. 67–83, Publicly Available Content Database, https://doi.org/10.4314/contjas.v7i1.5.
 [^10]: Dan Hicks, “The ‘Universal Museum’ Is a 21st-Century Myth.,” _Art Newspaper_, May 1, 2018, 129965069, pp. 5–5, Art Source.
+[^11]: “Metropolitan Museum and Egyptian Government Announce Initiative to Recognize Egypt’s Title to 19 Objects Originally from Tutankhamun’s Tomb - The Metropolitan Museum of Art,” November 9, 2010, https://www.metmuseum.org/press-releases/metropolitan-museum-and-egyptian-government-announce-initiative-to-recognize-egypts-title-to-19-objects-originally-from-tutankhamuns-tomb-2010-news.
+[^12]: “The Metropolitan Museum of Art Returns Coffin to Egypt - The Metropolitan Museum of Art,” February 15, 2019, https://www.metmuseum.org/press-releases/metropolitan-museum-of-art-returns-coffin-to-egypt-2019-news.
+[^13]: Graham Bowley and Tom Mashberg, “With New Seizures, Value of the Met’s Looted Artifacts Tops $95 Million,” Arts, The New York Times, June 30, 2026, https://www.nytimes.com/2026/06/30/arts/design/met-returns-looted-artifacts-95-million.html.
+[^14]: Alex Greenberger, “Metropolitan Museum of Art Returns Two Benin Bronzes, Signaling a Major Shift,” ARTnews.com, June 10, 2021, https://www.artnews.com/art-news/news/metropolitan-museum-of-art-returns-two-benin-bronzes-1234595399/.
