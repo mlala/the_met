@@ -45,5 +45,7 @@ TBD
 [^4]: James MacDonald, “The Forgotten Pyramids of Sudan,” _JSTOR Daily_, June 15, 2015, https://daily.jstor.org/forgotten-pyramids-sudan/.
 [^5]: “Story of Cities #5: Benin City, the Mighty Medieval City Lost without Trace; With Its Mathematical Layout and Earthworks Longer than the Great Wall of China, Benin City Was One of the Best Planned Cities in the World When London Was a Place of ‘Thievery and Murder’. So Why Is Nothing Left?,” _The Guardian (London, England)_, March 18, 2016, Gale General OneFile, https://link.gale.com/apps/doc/A446658246/ITOF?u=nysl_me_pratt&sid=bookmark-ITOF&xid=817c4db5.
 [^6]: “About The Met’s Collecting Practices - The Metropolitan Museum of Art,” https://www.metmuseum.org/policies/about-the-mets-collecting-practices.
-[]:
-[]:
+[^7]:
+[^8]:
+[^9]:
+[^10]:
