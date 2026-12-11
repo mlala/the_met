@@ -33,7 +33,7 @@ In short, the term was created as a shield from the repatriation process as thes
 
 In summary, my research left me with these questions and estimations:
 
-1. When were the African art collections acquired?
+1. When were the African art collections acquired? Was more of it pre-1970 or post-1970?
 2. How is the collection distributed between Egyptian art and the art of other African countries? 60-40? 70-30?
 3. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchases or another amount?
 4. How many African objects have been repatriated and to which countries? 50-100?
