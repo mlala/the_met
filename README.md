@@ -112,7 +112,8 @@ This figure completely blew me away. I guessed it would be at most a 70-30 split
  <details>
   <summary>Results</summary>
 
-[![African Art Origin](assets/egyptian_fig_histo_violin.png)](https://30a5e0cb-f2c3-456f-8d08-3782e6bfeb8d.plotly.app/)
+[![African Art Origin](assets/egyptian_histo_violin.png)](https://30a5e0cb-f2c3-456f-8d08-3782e6bfeb8d.plotly.app/)
+[![African Art Origin](assets/egyptian_histo_violin.png)](https://30a5e0cb-f2c3-456f-8d08-3782e6bfeb8d.plotly.app/)
 
 This data was the most interesting to me. The majority of the Egyptian art was accessioned pre-1970 but the majority of the other African art was post-1970. I used a logarithmic scale to keep the values of the non-Egyptian art visible since the percentage of the collection is so small. I want to know why their non-Egyptian African art collection is mainly post-1970. Was it a change in administration or curatorial vision? Was it the result of external pressure? I think a book about the history of The Met and art movements in New York City might provide the context I need. 
  </details>
@@ -121,6 +122,10 @@ This data was the most interesting to me. The majority of the Egyptian art was a
 
  <details>
   <summary>Results</summary>
+
+  [![African Art at The Met - Accessions](assets/accessions_fig.png)](https://25df0237-15bc-47c0-9beb-d57d1d761aae.plotly.app)
+
+  
 
  </details>
 
