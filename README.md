@@ -11,6 +11,9 @@ Where is African art? From prior classes and projects, I knew that Black America
 >
 Instead of looking into a European museum, I wanted to see if American museums had similar ill-gotten objects from Africa specifically. The Metropolitan Museum of Art was the perfect candidate for this project. 
 
+<details>
+ <summary>Read More</summary>
+
 Founded in 1870, the museum boasts to have "over 5,000 years of art from around the world for everyone to experience and enjoy."[^2] I have visited the Met several times in the past, usually for an exhibition or the Costume Institute's yearly display related to the Met Gala. I always noticed that there was an abundance of Egyptian art, but not much from other places in Africa. Here I formulated my first question, how much of the African art is from Egypt versus other African nations? Although colonization has touched every corner of Africa, there has been a sustained obsession with Egypt. From Queen Cleopatra to mummies chasing Scooby Doo, Egypt has a large cultural footprint. Underneath that, is an grim racist hierarchy. Egypt is seen as an early civilization, akin to the Romans, but the rest of Africa is labeled as savage and primitive. In a review of The Met's "The African Origin of Civilization" show in 2022, art critic Holland Cotter writes, 
 >"The Met’s holdings from the African continent have always been installed in two sections located far apart — literally at opposite ends of the Fifth Avenue building — reflecting antiquated, racist Western distinctions between “high” culture (Egypt) and “primitive” culture (most of the rest of Africa)...Because the Ancient Greeks admired Egyptian dynastic art, and learned from it, the Met’s Hellenophilic founders admired it too. At the same time, to them, almost any other art from Africa wasn’t “art,” and belonged in the American Museum of Natural History across Central Park. A change in institutional attitude only manifested itself starting in the late 1960s, when the Met began acquiring Nelson A. Rockefeller’s Museum of Primitive Art collection and, in 1982, built a wing to hold it."[^3]
 >
@@ -26,11 +29,13 @@ On the surface someone may give credit to what the museums stated. However, all 
 >
 In short, the term was created as a shield from the repatriation process as these large institutions would have a significant portion of their collection under scrutiny. I wondered then how The Met had evolved from signing this 2002 Declaration to its current support for restitution. Given the age of the museum and size of the African art collections, I guessed that maybe 50 - 100 objects have been returned to African nations by now.
 
+</details>
+
 In summary, my research left me with these questions and estimations:
 
 1. When were the African art collections acquired?
 2. How is the collection distributed between Egyptian art and the art of other African countries? 60-40? 70-30?
-3. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchase or another amount?
+3. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchases or another amount?
 4. How many African objects have been repatriated and to which countries? 50-100?
 
 
@@ -48,9 +53,20 @@ No AI was used in the research, brainstorming, writing, coding, data analysis, e
 - [Plotly - Open Source Library](https://plotly.com/python/)
 - [JupyterLab ](https://jupyter.org/)
 - The Metropolitan Museum of Art press releases and newspaper articles on repatriations[^11][^12][^13][^14]
-### Methods
+### Process
+The Metropolitan Museum of Art dataset contained over 500,000 entries and working with such a large amount of records made Python the best choice for data cleaning and visualization. I used the JupyterLab platform to create .ipynb files from Python code. Pandas was my main Python library used to clean, sort, and create various dataframes (a type of table) from the data. I also used Numpy as an accessory to my other Python libraries to facilitate calculation methods on the data. OpenRefine is an open source tool that helped me convert data types, such as objects to text, or filter categories that did not use standard vocabularies. Plotly’s library was used to create all the visualizations from the data. 
+ 
+ <details>
+ <summary>Read More</summary>
+ 
+To start, I used Pandas to import The Met CSV into JupyterLab and convert it into a dataframe. From there my first task was to select the African art objects. I created a list of African countries and used that list to extract most of the records. When I reviewed the unique values in the country column, I realized that a lot of the entries had question marks, uses of “probably”, hyphens or slashes indicating multiple countries, regions of a country like Northwest Uganda, and other variables. I decided to eliminate any entries that had multiple countries listed, question marks or words that indicated doubt. Then I dropped any remaining entries that did not have a country listed. I decided that entries that had a region specified would be consolidated under the country and the region removed. For example, entries with Southwest Nigeria would be relabeled as Nigeria. With the help of my professor, I created a Python for loop to extract all the entries with a region and then exported it as a CSV. I used OpenRefine to cluster and clean up the country names, making sure that countries like South Africa and South Sudan weren’t eliminated. The remaining entries without a region were saved as a separate dataframe. I imported the consolidated country entries and merged it with the remaining entries to create a new dataframe of cleaned data. 
 
+With all of the African countries accounted for, I had to figure out accession years. I removed any entries that did not have values for the AccessionYear column and then exported it to OpenRefine to convert the years from object to number datatype. It’s easier to convert numbers to time data for visualization accuracy rather than try to convert from object data. To reduce the file size I removed any columns that were not relevant to my research. I kept the column Object ID to serve as the unique identifier for each object.
 
+Now I had 33,756 entries in a cleaned dataframe. From this reduced dataset I created separate CSVs, dataframes, and visualizations for each of my research questions.
+
+ </details>
+ 
 ## Results
 
 TBD
