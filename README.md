@@ -66,6 +66,21 @@ With all of the African countries accounted for, I had to figure out accession y
 
 Now I had 33,756 entries in a cleaned dataframe. From this reduced dataset I created separate CSVs, dataframes, and visualizations for each of my research questions.
 
+1. When were the African art collections acquired? 
+
+I looked for the earliest and latest years listed under AccessionYear and got the range 1881 - 2026. I used Plotly to create a line graph and saw that there were several spikes. To get the best sense of the accession numbers, I added a 10 year average column to plot a second line on the graph. This shows the general pattern of activity across time and makes it easier to interpret the spiky sections.
+
+2. How is the collection distributed between Egyptian art and the art of other African countries? 
+
+To answer a question about distribution, I wanted to make a pie chart in Plotly. Since I was only comparing two values, a pie chart would represent the data accurately. I added a new column, Egyptian,  to the dataframe to hold values of Egypt or Other African Countries. I grouped and filtered entries by Egypt in the Country column and then added the appropriate label to the Egyptian column. For colors, I decided that Egypt is associated with yellow for the pyramids and sarcophagi and the rest of the countries could be black as in the Black diaspora.
+
+I also was curious to see whether the distribution of these two categories changed over time. I created a new dataframe grouped by the AccessionYear and Egyptian column. Using the same colors, I created a histogram with a violin chart above to show the differences between categories over time. Because the categories would overlap on the histogram, I thought the violin would clarify the distribution. Additionally, I added a green vertical line for the year 1970 to determine if there was any significant change in amount or country.
+
+3. When was most of the collection acquired? Before or after the 1970 Convention?
+
+I decided to split the entries into pre- and post-1970. First, I converted the AccessionYear column from number to time data. Then I added a column, Acc_Year_Only, to display the four digit year instead of the long timedelta. I added another column, UNESCO, grouped, filtered, and labeled every pre-1970 entry as red and post-1970 as green. The International Council of Museums created the Red List[^15], a list of cultural items that are highly susceptible to illicit trafficking and theft. Although my research did not explore this, it inspired the color scheme for some of my visualizations.
+
+
  </details>
  
 ## Results
@@ -91,3 +106,4 @@ TBD
 [^12]: “The Metropolitan Museum of Art Returns Coffin to Egypt - The Metropolitan Museum of Art,” February 15, 2019, https://www.metmuseum.org/press-releases/metropolitan-museum-of-art-returns-coffin-to-egypt-2019-news.
 [^13]: Graham Bowley and Tom Mashberg, “With New Seizures, Value of the Met’s Looted Artifacts Tops $95 Million,” Arts, The New York Times, June 30, 2026, https://www.nytimes.com/2026/06/30/arts/design/met-returns-looted-artifacts-95-million.html.
 [^14]: Alex Greenberger, “Metropolitan Museum of Art Returns Two Benin Bronzes, Signaling a Major Shift,” ARTnews.com, June 10, 2021, https://www.artnews.com/art-news/news/metropolitan-museum-of-art-returns-two-benin-bronzes-1234595399/.
+[^15]: “Red Lists,” _International Council of Museums_, n.d., https://icom.museum/en/red-lists/.
