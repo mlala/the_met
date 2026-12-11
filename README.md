@@ -89,7 +89,7 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
 
 <details>
  <summary>Results</summary>
- [![Image Description](@allyears.png)](https://www.markdownlang.com)
+ ![Image Description](/docs/assets/allyears.png)
 
  </details>
 
