@@ -94,6 +94,7 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
 
 also
 
+[![lulu](assets/allyears.png)](assets/allyears2.html)
 
 ![lulu](assets/allyears.png)
 
