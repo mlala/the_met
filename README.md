@@ -150,7 +150,9 @@ These numbers disappointed me greatly. I can only imagine how empty African muse
 
 ## Reflection and Future Projects
 
-TBD
+The results of my data were very enlightening and sobering. The sheer amount of items from Egypt makes me wonder what Egyptian museum collections look like. Is there anything left in the country? The Met is only one museum of many that has Egyptian art. The numbers decimate the universal museum argument as well. I would like to see research done on international museum visitors, maybe a survey, that asks what type of art they came to see and what type of art they cannot see in their home countries. Additionally, it would be interesting to compare the other museums that signed the 2002 Declaration and see if their permanent collections and repatriation processes generate similar numbers. I'd also like to find a museum that has contemporary and ancient African art and see how the numbers stack up. 
+
+The art world has a long way to go to make things right and I hope that this data encourages people to investigate their local museums and advocate for change.
 
 ## Sources
 [^1]: Emery Patrick Effiboley, “Reflections on the Issue of Repatriation of Looted and Illegally Acquired African Cultural Objects in Western Museums,” _Contemporary Journal of African Studies_ (Accra) 7, no. 1 (2020): 67–83, 3130636286, pp. 67–83, Publicly Available Content Database, https://doi.org/10.4314/contjas.v7i1.5.
