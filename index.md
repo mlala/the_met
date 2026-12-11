@@ -155,6 +155,7 @@ The results of my data were very enlightening and sobering. The sheer amount of 
 The art world has a long way to go to make things right and I hope that this data encourages people to investigate their local museums and advocate for change.
 
 ## Sources
+
 [^1]: Emery Patrick Effiboley, “Reflections on the Issue of Repatriation of Looted and Illegally Acquired African Cultural Objects in Western Museums,” _Contemporary Journal of African Studies_ (Accra) 7, no. 1 (2020): 67–83, 3130636286, pp. 67–83, Publicly Available Content Database, https://doi.org/10.4314/contjas.v7i1.5.
 [^2]: “About The Met - The Metropolitan Museum of Art,” https://www.metmuseum.org/about-the-met.
 [^3]: Holland Cotter, “In ‘African Origin’ Show at Met, New Points of Light Across Cultures,” Arts, _The New York Times_, January 6, 2022, https://www.nytimes.com/2022/01/06/arts/design/met-museum-african-origin-exhibit.html.
