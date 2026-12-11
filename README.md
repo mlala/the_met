@@ -139,7 +139,11 @@ The stark difference pre- and post-1970 is quite clear. Roughly 85% of the colle
 
  <details>
   <summary>Results</summary>
+  
+- Repatriated objects to Egypt: **21**
+- Repatriated objects to Benin: **2**
 
+These numbers disappointed me greatly. I can only imagine how empty African museums must be if this is indicative of the repatriation rate in 2026. I want to know how long this process takes and how many other items do they plan to return. Is there a waiting list of other countries? How many objects are being researched right now? Is this a similar number to other collections at The Met? Are there external or internal powers that are delaying this process? As well-funded and world-renowned as The Met is, I thought they would be further along in this effort. I'd like to visit The Met archive and explore whether the executives that signed the 2002 Declaration are still working at the museum. 
  </details>
 
 
