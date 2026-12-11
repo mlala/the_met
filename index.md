@@ -84,20 +84,75 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
  </details>
  
 ## Results
+Click each chart for the interactive version.
 
+**1. When were the African art collections acquired?**
 
-<div>
-    <iframe class="chart-container" src="https://youtube.com/embed/4aQwT3n2c1Q" height="" width="" frameborder="0">
-    </iframe>
-</div>
+ <details>
+  <summary>Results</summary>
 
+[![Accessioned African Art at the Met](assets/allyears.png)](https://d5e084a4-358a-40e5-a978-7e0b0120a2d1.plotly.app/)
 
+When I first compiled this data I was fairly surprised. I thought maybe there would be a significant peak in the beginning but it would slope gradually downward over time. Instead the 10 Year Average line in red shows that most accessions occurred before 1940.
+
+ </details>
+
+**2. How is the collection distributed between Egyptian art and the art of other African countries? 60-40? 70-30?** 
+
+ <details>
+  <summary>Results</summary>
+
+[![African Countries at the Met](assets/egyptian_fig_pie.png)](https://e82acf07-1120-4f28-824c-29519d754faa.plotly.app)
+
+This figure completely blew me away. I guessed it would be at most a 70-30 split. The actual count is 30,984 Egyptian objects to 2,772 objects from elsewhere. I would like to go back to the original dataset and see if the objects that were excluded due to unclear country attribution increase the amount of non-Egyptian art or if it barely makes a dent. I also started searching on The Met's library page and saw several documents about expeditions in Egypt. It appears that The Met had an outpost there, which would partially explain the volume. However, it is still so extreme that I want to compare it to other museums. Is there a similar ratio at the British Museum or the Louvre?
+ </details>
+ 
+**3. When was most of the collection acquired? Before or after the 1970 Convention?**
+
+ <details>
+  <summary>Results</summary>
+
+[![African Art Acquired pre- and post-UNESCO 1970 Convention](assets/unesco_pie.png)](https://41737d6a-c02d-4619-930a-ba3178145ccf.plotly.app)
+
+I was a little disappointed but not entirely surprised. I thought the ratio would be closer to maybe 70-30 but it does align with the first line chart. 
+
+[![African Art Origin](assets/egyptian_histo_violin.png)](https://30a5e0cb-f2c3-456f-8d08-3782e6bfeb8d.plotly.app/)
+
+This distribution was the most interesting to me. The majority of the Egyptian art was accessioned pre-1970 but the majority of the other African art was post-1970. I used a logarithmic scale to keep the values of the non-Egyptian art visible since the percentage of the collection is so small. I want to know why their non-Egyptian African art collection is mainly post-1970. Was it a change in administration or curatorial vision? Was it the result of external pressure? I think a book about the history of The Met and art movements in New York City might provide the context I need. 
+ </details>
+
+**4. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchases or another amount?**
+
+ <details>
+  <summary>Results</summary>
+
+  [![African Art at The Met - Accessions](assets/accessions_fig.png)](https://25df0237-15bc-47c0-9beb-d57d1d761aae.plotly.app)
+
+  Given the data I have looked at thus far, I still did not think the amount of purchases would be so high. I thought maybe the volume of accessions would be from gifts or bequests. As old as the museum is, I figured a lot of wealthy figures might have left collections in their will. 
+
+ [![African Art at The Met - Accession Types](assets/unesco_percent.png)](https://98aff2c8-8751-4838-836b-fa2ecc5ccac4.plotly.app)  
+
+The stark difference pre- and post-1970 is quite clear. Roughly 85% of the collection was acquired through gifts and purchases pre-1970. I want to know what caused this shift. Did the 1970 Convention crash the artifacts market? Was the museum satisfied with the collection by that time? Was it a storage issue? Did internal policies at the time limit which objects could be acquired?
+ </details>
+
+**5. How many African objects have been repatriated and to which countries? 50-100?**
+
+ <details>
+  <summary>Results</summary>
+  
+- Repatriated objects to Egypt: **21**
+- Repatriated objects to Benin: **2**
+
+These numbers disappointed me greatly. I can only imagine how empty African museums must be if this is indicative of the repatriation rate in 2026. I want to know how long this process takes and how many other items do they plan to return. Is there a waiting list of other countries? How many objects are being researched right now? Is this a similar number to other collections at The Met? Are there external or internal powers that are delaying this process? As well-funded and world-renowned as The Met is, I thought they would be further along in this effort. I'd like to visit The Met archive and explore whether the executives that signed the 2002 Declaration are still working at the museum. 
+ </details>
 
 
 
 ## Reflection and Future Projects
 
-TBD
+The results of my data were very enlightening and sobering. The sheer amount of items from Egypt makes me wonder what Egyptian museum collections look like. Is there anything left in the country? The Met is only one museum of many that has Egyptian art. The numbers decimate the universal museum argument as well. I would like to see research done on international museum visitors, maybe a survey, that asks what type of art they came to see and what type of art they cannot see in their home countries. Additionally, it would be interesting to compare the other museums that signed the 2002 Declaration and see if their permanent collections and repatriation processes generate similar numbers. I'd also like to find a museum that has contemporary and ancient African art and see how the numbers stack up. 
+
+The art world has a long way to go to make things right and I hope that this data encourages people to investigate their local museums and advocate for change.
 
 ## Sources
 [^1]: Emery Patrick Effiboley, “Reflections on the Issue of Repatriation of Looted and Illegally Acquired African Cultural Objects in Western Museums,” _Contemporary Journal of African Studies_ (Accra) 7, no. 1 (2020): 67–83, 3130636286, pp. 67–83, Publicly Available Content Database, https://doi.org/10.4314/contjas.v7i1.5.
