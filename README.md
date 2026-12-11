@@ -85,9 +85,51 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
  
 ## Results
 
+1. When were the African art collections acquired? 
 
+<details>
+ <summary>Results</summary>
+ [![Image Description](@allyears.png)](https://www.markdownlang.com)
 
+ </details>
 
+2. How is the collection distributed between Egyptian art and the art of other African countries? 60-40? 70-30? 
+
+<details>
+ <summary>Results</summary>
+
+ </details>
+ 
+3. When was most of the collection acquired? Before or after the 1970 Convention?
+
+<details>
+ <summary>Results</summary>
+
+ </details>
+
+4. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchases or another amount?
+
+<details>
+ <summary>Results</summary>
+
+ </details>
+
+5. How many African objects have been repatriated and to which countries? 50-100?
+
+<details>
+ <summary>Results</summary>
+
+ </details>
+
+<img src="example.jpg" alt="Responsive Image" style="max-width: 100%; height: auto;">
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/VIDEO_ID" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+</iframe>
 
 
 
