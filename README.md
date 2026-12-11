@@ -78,7 +78,7 @@ I also was curious to see whether the distribution of these two categories chang
 
 3. When was most of the collection acquired? Before or after the 1970 Convention?
 
-I decided to split the entries into pre- and post-1970. First, I converted the AccessionYear column from number to time data. Then I added a column, Acc_Year_Only, to display the four digit year instead of the long timedelta. I added another column, UNESCO, grouped, filtered, and labeled every pre-1970 entry as red and post-1970 as green. The International Council of Museums created the Red List[^15], a list of cultural items that are highly susceptible to illicit trafficking and theft. Although my research did not explore this, it inspired the color scheme for some of my visualizations.
+I decided to split all of the entries into pre- and post-1970 for another pie chart. First, I converted the AccessionYear column from number to time data. Then I added a column, Acc_Year_Only, to display the four digit year instead of the long timedelta. I added another column, UNESCO, grouped, filtered, and labeled every pre-1970 entry as red and post-1970 as green. The International Council of Museums created the Red List,[^15] a list of cultural items that are highly susceptible to illicit trafficking and theft. Although my research did not explore this, it inspired the color scheme for some of my visualizations.
 
 
  </details>
