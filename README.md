@@ -89,7 +89,13 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
 
 <details>
  <summary>Results</summary>
- ![Image Description](/docs/assets/allyears.png)
+
+[![lulu](assets/allyears.png)](assets/allyears.html)
+
+also
+
+
+![lulu](assets/allyears.png)
 
  </details>
 
@@ -121,15 +127,8 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
 
  </details>
 
-<img src="example.jpg" alt="Responsive Image" style="max-width: 100%; height: auto;">
+<img src="assets/allyears.png" alt="Responsive Image" style="max-width: 100%; height: auto;">
 
-<iframe width="560" height="315" 
-        src="https://www.youtube.com/embed/VIDEO_ID" 
-        title="YouTube video player" 
-        frameborder="0" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-        allowfullscreen>
-</iframe>
 
 
 
