@@ -84,19 +84,16 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
  </details>
  
 ## Results
+Click each chart for the interactive version.
 
 1. When were the African art collections acquired? 
 
-<details>
- <summary>Results</summary>
+ <details>
+  <summary>Results</summary>
 
-[![lulu](assets/allyears.png)](assets/allyears.html)
+[![Accessioned African Art at the Met](assets/allyears.png)](https://d5e084a4-358a-40e5-a978-7e0b0120a2d1.plotly.app/)
 
-also
-
-[![lulu](assets/allyears.png)](assets/allyears2.html)
-
-![lulu](assets/allyears.png)
+When I first compiled this data I was fairly surprised. I thought maybe there would be a significant peak in the beginning but it would slope gradually downward over time. Instead the 10 Year Average line in red shows that most accessions occurred before 1940.
 
  </details>
 
@@ -105,6 +102,9 @@ also
 <details>
  <summary>Results</summary>
 
+[![African Countries at the Met](assets/egyptian_fig_pie.png)](https://e82acf07-1120-4f28-824c-29519d754faa.plotly.app)
+
+This figure completely blew me away. I guessed it would be at most a 70-30 split. These numbers show that there is only a small amount of non-Egyptian African art in the collection. The actual count is 30,984 Egyptian objects to 2,772 objects from elsewhere. I would like to go back to the original figure and see if the objects that were excluded due to unclear country attribution increase the amount of non-Egyptian art or if it barely makes a dent. I also started searching on The Met's library page and saw several documents about expeditions in Egypt. It appears that The Met had an outpost there, which would partially explain the volume. However, it is still so extreme that I want to compare it to other comparable museums. Is this the ratio at the British Museum or the Louvre?
  </details>
  
 3. When was most of the collection acquired? Before or after the 1970 Convention?
@@ -112,6 +112,9 @@ also
 <details>
  <summary>Results</summary>
 
+[![African Art Origin](assets/egyptian_fig_histo_violin.png)](https://30a5e0cb-f2c3-456f-8d08-3782e6bfeb8d.plotly.app/)
+
+This data was the most interesting to me. The majority of the Egyptian art was accessioned pre-1970 but the majority of the other African art was post-1970. I used a logarithmic scale to keep the values of the non-Egyptian art visible since the percentage of the collection is so small. I want to know why their non-Egyptian African art collection is mainly post-1970. Was it a change in administration or curatorial vision? Was it the result of external pressure? I think a book about the history of The Met and art movements in New York City might provide the context I need. 
  </details>
 
 4. How were the artworks acquired? Purchase, gift, or bequest? Was it 50% purchases or another amount?
