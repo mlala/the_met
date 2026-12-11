@@ -128,8 +128,11 @@ This distribution was the most interesting to me. The majority of the Egyptian a
 
   [![African Art at The Met - Accessions](assets/accessions_fig.png)](https://25df0237-15bc-47c0-9beb-d57d1d761aae.plotly.app)
 
-  
+  Given the data I have looked at thus far, I still did not think the amount of purchases would be so high. I thought maybe the volume of accessions would be from gifts or bequests. As old as the museum is, I figured a lot of wealthy figures might have left collections in their will. 
 
+ [![African Art at The Met - Accession Types](assets/unesco_percent.png)](https://98aff2c8-8751-4838-836b-fa2ecc5ccac4.plotly.app)  
+
+The stark difference pre- and post-1970 is quite clear. Roughly 85% of the collection was acquired through gifts and purchases pre-1970. I want to know what caused this shift. Did the 1970 Convention crash the artifacts market? Was the museum satisfied with the collection by that time? Was it a storage issue? Did internal policies at the time limit which objects could be acquired?
  </details>
 
 **5. How many African objects have been repatriated and to which countries? 50-100?**
