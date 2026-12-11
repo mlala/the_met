@@ -86,10 +86,7 @@ I decided to split all of the entries into pre- and post-1970 for another pie ch
 ## Results
 
 
-<div>
-    <iframe src="https://youtube.com/embed/4aQwT3n2c1Q" height="" width="" frameborder="0">
-    </iframe>
-</div>
+
 
 
 
